@@ -27,8 +27,8 @@ import (
 	"io"
 	"os"
 
-	"github.com/axw/gocov"
-	"github.com/axw/gocov/gocov/convert"
+	"github.com/murli-n/gocov"
+	"github.com/murli-n/gocov/gocov/convert"
 )
 
 func usage() {
